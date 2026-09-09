@@ -1,0 +1,89 @@
+{
+  "dataset_id": "5",
+  "dataset_name": "nexora_medium_tough_ecommerce_test",
+  "target": "unit_price_inr",
+  "features": [
+    "city",
+    "category",
+    "sales_channel",
+    "customer_tier",
+    "country",
+    "quantity",
+    "rating",
+    "discount_pct"
+  ],
+  "task_type": "regression",
+  "best_model": "random_forest_regressor",
+  "metrics": {
+    "r2": 0.800431,
+    "mae": 4687.48,
+    "rmse": 6413.272145
+  },
+  "model_comparison": [
+    {
+      "model": "linear_regression",
+      "score": 0.4286201885246068,
+      "metrics": {
+        "r2": 0.42862,
+        "mae": 9083.826784,
+        "rmse": 10851.63619
+      }
+    },
+    {
+      "model": "random_forest_regressor",
+      "score": 0.8004306789956627,
+      "metrics": {
+        "r2": 0.800431,
+        "mae": 4687.48,
+        "rmse": 6413.272145
+      }
+    },
+    {
+      "model": "gradient_boosting_regressor",
+      "score": 0.4432281212156749,
+      "metrics": {
+        "r2": 0.443228,
+        "mae": 7033.909998,
+        "rmse": 10712.02125
+      }
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "discount_pct",
+      "importance": 0.510811
+    },
+    {
+      "feature": "quantity",
+      "importance": 0.198339
+    },
+    {
+      "feature": "rating",
+      "importance": 0.139344
+    },
+    {
+      "feature": "city",
+      "importance": 0.109407
+    },
+    {
+      "feature": "category",
+      "importance": 0.022717
+    },
+    {
+      "feature": "customer_tier",
+      "importance": 0.012484
+    },
+    {
+      "feature": "sales_channel",
+      "importance": 0.006897
+    },
+    {
+      "feature": "country",
+      "importance": 0.0
+    }
+  ],
+  "training_rows": 40,
+  "test_rows": 10,
+  "total_rows_used": 50,
+  "test_size": 0.2
+}

@@ -1,0 +1,93 @@
+# ==========================================
+# NEXORA AI - ROOT GITIGNORE
+# ==========================================
+
+# -------------------------------
+# ENVIRONMENT / SECRETS
+# -------------------------------
+.env
+.env.*
+!.env.example
+
+# -------------------------------
+# NODE.JS DEPENDENCIES
+# -------------------------------
+node_modules/
+**/node_modules/
+
+# -------------------------------
+# NEXT.JS BUILD FILES
+# -------------------------------
+.next/
+**/.next/
+out/
+**/out/
+
+# -------------------------------
+# PYTHON GENERATED FILES
+# -------------------------------
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# -------------------------------
+# PRIVATE DATABASE BACKUPS
+# -------------------------------
+backup/
+
+# -------------------------------
+# USER UPLOADS / GENERATED DATA
+# -------------------------------
+backend/uploads/
+uploads/
+
+# -------------------------------
+# SCREENSHOTS / LOCAL DEVELOPMENT
+# -------------------------------
+backend/screenshots/
+
+# -------------------------------
+# ZIP / ARCHIVE FILES
+# -------------------------------
+backend/backend.zip
+frontend/app/datasets.zip
+
+# -------------------------------
+# IDE / EDITOR
+# -------------------------------
+.vscode/
+.idea/
+
+# -------------------------------
+# OPERATING SYSTEM
+# -------------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------------
+# LOG FILES
+# -------------------------------
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# -------------------------------
+# TEST / COVERAGE OUTPUT
+# -------------------------------
+coverage/
+.nyc_output/
+
+# -------------------------------
+# TEMPORARY FILES
+# -------------------------------
+tmp/
+temp/
+*.tmp
+
+# -------------------------------
+# PROJECT TREE / LOCAL NOTES
+# -------------------------------
+project-tree.txt
+backend-tree.txt
+backend-docs-tree.txt

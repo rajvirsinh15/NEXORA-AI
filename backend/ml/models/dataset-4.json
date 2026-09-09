@@ -1,0 +1,51 @@
+{
+  "dataset_id": "4",
+  "dataset_name": "nexora_employee_data",
+  "target": "salary",
+  "features": [
+    "city",
+    "department",
+    "experience_months",
+    "status"
+  ],
+  "task_type": "regression",
+  "best_model": "random_forest_regressor",
+  "metrics": {
+    "r2": 0.706796,
+    "mae": 3292.0,
+    "rmse": 3707.828835
+  },
+  "model_comparison": [
+    {
+      "model": "random_forest_regressor",
+      "score": 0.7067963222748814,
+      "metrics": {
+        "r2": 0.706796,
+        "mae": 3292.0,
+        "rmse": 3707.828835
+      }
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "experience_months",
+      "importance": 0.482285
+    },
+    {
+      "feature": "department",
+      "importance": 0.35714
+    },
+    {
+      "feature": "city",
+      "importance": 0.135851
+    },
+    {
+      "feature": "status",
+      "importance": 0.024724
+    }
+  ],
+  "training_rows": 12,
+  "test_rows": 3,
+  "total_rows_used": 15,
+  "test_size": 0.2
+}
