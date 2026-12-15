@@ -1,0 +1,9 @@
+NEXORA AI is an AI-powered business analytics platform.
+
+The platform allows users to upload business datasets and documents.
+
+NEXORA analyzes data, generates insights, creates visualizations, and answers questions using evidence from the user's data.
+
+The RAG system retrieves relevant document sections before generating an answer.
+
+Users can ask questions about their uploaded documents and receive answers grounded in retrieved evidence.

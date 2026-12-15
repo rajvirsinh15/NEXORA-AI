@@ -1,0 +1,7 @@
+.env*
+node_modules
+.venv
+.next
+uploads
+ml/models
+*.log

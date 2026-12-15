@@ -1,0 +1,13 @@
+const router=require("express").Router();
+const owner=require("../services/owner");
+const dashboard=require("../services/dashboardCopy");
+router.get("/workspace/live",require("../middleware/verifyToken"),dashboard.live);
+router.post("/login",owner.login);
+router.use(owner.guard);
+router.get("/summary",owner.summary);
+router.post("/logout",owner.logout);
+router.put("/password",owner.rotate);
+router.patch("/:id/status",owner.status);
+router.get("/workspace/dashboard",dashboard.history);
+router.put("/workspace/dashboard",dashboard.publish);
+module.exports=router;

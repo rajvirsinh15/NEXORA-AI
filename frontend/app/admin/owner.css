@@ -1,0 +1,36 @@
+.owner{background:#0a1020;color:#f5f7ff;min-height:100dvh;color-scheme:dark;font:15px/1.5 "Segoe UI",system-ui,sans-serif}
+.owner button,.owner a{cursor:pointer}.owner button:disabled{opacity:.52;cursor:default}
+.owner :focus-visible{outline:3px solid #9186ff;outline-offset:3px}
+.oa-login{min-height:100dvh;display:grid;place-items:center;background:radial-gradient(ellipse at 10% 15%,#352680,transparent 54%),radial-gradient(ellipse at 90% 95%,#11444a,transparent 48%),#090d1b;padding:20px}
+.oa-login section,.oa-box,.oa-cards>div{background:#121b31;border:1px solid #29354e;border-radius:19px;padding:24px;min-width:0}
+.oa-login section{width:min(100%,440px);padding:clamp(24px,4vw,42px);box-shadow:0 30px 90px #03051266}
+.oa-brand,.oa-layout aside button,.oa-action,.oa-btn,.oa-layout header,.oa-filters,.oa-event{display:flex;align-items:center;gap:11px}
+.oa-brand{font-weight:750;font-size:21px;margin-bottom:38px;letter-spacing:-.7px}
+.owner h1{font-size:clamp(28px,4vw,37px);letter-spacing:-1.3px;font-weight:700;line-height:1.2;margin:9px 0}
+.oa-box h2{font-weight:650;font-size:20px}
+.oa-box p,.oa-login p,.oa-cards p,.oa-layout footer p{color:#b6c4dd;font-size:14px;margin:5px 0;overflow-wrap:anywhere}
+.oa-login form,.oa-box form{display:grid;gap:18px;margin:24px 0;max-width:420px}
+.oa-login input,.oa-box input,.oa-box select{display:block;width:100%;padding:12px 14px;margin-top:7px;background:#0b1326;border:1px solid #3d4a64;border-radius:10px;color:white}
+.oa-btn{background:#5846de;justify-content:center;font-weight:650;color:white;padding:14px;border-radius:11px}
+.oa-login a,.oa-layout header button{color:#c0bbff;font-weight:600}
+.oa-login [role=alert],.oa-msg{color:#ffe2c4;padding:12px;border-radius:10px;background:#443034;margin-bottom:14px}
+.oa-layout{display:grid;grid-template-columns:252px minmax(0,1fr)}
+.oa-layout aside{position:sticky;top:0;height:100dvh;display:flex;flex-direction:column;border-right:1px solid #26324b;background:#0e172b;padding:30px 18px;overflow:auto}
+.oa-layout small{color:#92e6d5;font-weight:700;font-size:10px;letter-spacing:1.8px}
+.oa-layout nav{margin:16px 0}
+.oa-layout aside button{padding:13px 10px;border-radius:10px;width:100%;font-weight:550;color:#c3cee4;margin:3px 0}
+.oa-layout aside button:hover,.oa-action:hover{background:#243152}
+.oa-layout aside button[aria-pressed=true]{background:#342d72;color:white}
+.oa-layout footer{margin-top:auto;padding-top:20px;border-top:1px solid #303d55}
+.oa-layout main{min-width:0;padding:clamp(16px,4vw,54px);width:100%;max-width:1500px;margin:auto;margin-top:0}
+.oa-layout header,.oa-event{justify-content:space-between;flex-wrap:wrap;margin-bottom:22px}
+.oa-action{border:1px solid #44516e;border-radius:9px;padding:9px 12px;font-size:14px}
+.oa-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;margin-bottom:24px}
+.oa-cards>div{padding:18px}.oa-cards strong{font-size:25px;overflow-wrap:anywhere}
+.oa-scroll{overflow:auto}.oa-box table{width:100%;white-space:nowrap;text-align:left;font-size:14px}
+.oa-box th,.oa-box td,.oa-event{padding:15px 10px;border-bottom:1px solid #29364d}
+.oa-box th{color:#b3c0da;font-size:12px}
+.oa-green,.oa-red{background:#103c39;color:#95efd4;border-radius:20px;padding:5px 10px;font-size:12px}
+.oa-red{background:#482537;color:#ffb6bf}
+.oa-filters{margin-bottom:15px}.oa-filters select{width:auto}
+@media(max-width:850px){.oa-layout{display:block}.oa-layout aside{position:static;height:auto;padding:14px}.oa-layout nav{display:flex;overflow:auto;margin:5px 0}.oa-layout aside button{white-space:nowrap;width:auto}.oa-layout .oa-brand{margin:0}.oa-layout aside small{display:none}.oa-layout footer{display:flex;justify-content:space-between;align-items:center;padding:0}.oa-box{padding:14px}.oa-filters{flex-wrap:wrap}}

@@ -1,0 +1,49 @@
+services:
+  db:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: nexora
+      MYSQL_USER: nexora
+      MYSQL_PASSWORD: ${DB_SECRET:?run init first}
+      MYSQL_ROOT_PASSWORD: ${ROOT_SECRET:?run init first}
+    volumes:
+      - database:/var/lib/mysql
+      - ./backend/database/schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL","mysql -h127.0.0.1 -unexora -p$$MYSQL_PASSWORD nexora -e 'SELECT 1 FROM users LIMIT 1' >/dev/null 2>&1"]
+      interval: 5s
+      timeout: 5s
+      retries: 35
+  api:
+    build: ./backend
+    init: true
+    mem_limit: 1536m
+    pids_limit: 160
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_HOST: db
+      DB_NAME: nexora
+      DB_USER: nexora
+      DB_PASSWORD: ${DB_SECRET}
+      JWT_SECRET: ${JWT_SECRET:?run init first}
+      EMAIL_USER: ${EMAIL_USER:-}
+      EMAIL_PASS: ${EMAIL_PASS:-}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      NEXORA_CHAT_MODEL: openai/gpt-oss-20b
+    volumes:
+      - datasets:/srv/uploads
+      - models:/srv/ml/models
+      - ./docs:/docs:ro
+  web:
+    build: ./frontend
+  gateway:
+    image: nginx:stable-alpine
+    ports: ["127.0.0.1:8080:80"]
+    volumes: ["./gateway.conf:/etc/nginx/conf.d/default.conf:ro"]
+    depends_on: [api,web]
+volumes:
+  database:
+  datasets:
+  models:
